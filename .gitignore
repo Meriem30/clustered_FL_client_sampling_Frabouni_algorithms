@@ -1,0 +1,13 @@
+*.pyc
+*.png
+*.pth
+*.pkl
+data/MNIST/*
+data/cifar*
+*.pdf
+experiments_info/*.py
+*.sh
+plots/*
+plots_func/*
+plots_paper.py
+plots_appendix.py
