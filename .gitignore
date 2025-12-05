@@ -11,3 +11,4 @@ plots/*
 plots_func/*
 plots_paper.py
 plots_appendix.py
+clustered*/

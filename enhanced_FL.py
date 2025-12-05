@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+import warnings
+warnings.filterwarnings("ignore", message="PyTorch is not compiled with NCCL support")
 from typing import Any
 
 import os
